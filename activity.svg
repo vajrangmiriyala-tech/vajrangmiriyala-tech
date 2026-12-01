@@ -23,8 +23,8 @@
 <rect x="266.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="281.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="296.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
+<text x="295" y="260" font-size="10" fill="#8b949e">Apr</text>
 <rect x="311.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
-<text x="310" y="260" font-size="10" fill="#8b949e">Apr</text>
 <rect x="326.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="341.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="356.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
@@ -39,8 +39,8 @@
 <rect x="461.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="476.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="491.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
+<text x="490" y="260" font-size="10" fill="#8b949e">Jul</text>
 <rect x="506.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
-<text x="505" y="260" font-size="10" fill="#8b949e">Jul</text>
 <rect x="521.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="536.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="551.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
@@ -64,6 +64,6 @@
 <text x="760" y="260" font-size="10" fill="#8b949e">Nov</text>
 <rect x="776.0" y="210.5" width="12.5" height="29.5" rx="2.5" fill="#3fb950"/>
 <rect x="791.0" y="216.0" width="12.5" height="24.0" rx="2.5" fill="#3fb950"/>
-<rect x="806.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#3fb950"/>
-<text x="40" y="284" font-size="13" fill="#8b949e">310 contributions in the last 52 weeks</text>
+<rect x="806.0" y="234.5" width="12.5" height="5.5" rx="2.5" fill="#3fb950"/>
+<text x="40" y="284" font-size="13" fill="#8b949e">314 contributions in the last 52 weeks</text>
 </svg>
