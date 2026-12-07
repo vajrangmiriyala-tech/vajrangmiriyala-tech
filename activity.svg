@@ -48,8 +48,8 @@
 <rect x="581.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="596.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="611.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
+<text x="610" y="260" font-size="10" fill="#8b949e">Sep</text>
 <rect x="626.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
-<text x="625" y="260" font-size="10" fill="#8b949e">Sep</text>
 <rect x="641.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="656.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="671.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
@@ -63,6 +63,7 @@
 <rect x="761.0" y="210.5" width="12.5" height="29.5" rx="2.5" fill="#3fb950"/>
 <rect x="776.0" y="216.0" width="12.5" height="24.0" rx="2.5" fill="#3fb950"/>
 <rect x="791.0" y="213.3" width="12.5" height="26.7" rx="2.5" fill="#3fb950"/>
-<rect x="806.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
-<text x="40" y="284" font-size="13" fill="#8b949e">337 contributions in the last 52 weeks</text>
+<rect x="806.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#3fb950"/>
+<text x="805" y="260" font-size="10" fill="#8b949e">Dec</text>
+<text x="40" y="284" font-size="13" fill="#8b949e">341 contributions in the last 52 weeks</text>
 </svg>
