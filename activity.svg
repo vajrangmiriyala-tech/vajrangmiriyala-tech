@@ -25,8 +25,8 @@
 <rect x="296.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="311.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="326.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
+<text x="325" y="260" font-size="10" fill="#8b949e">May</text>
 <rect x="341.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#3fb950"/>
-<text x="340" y="260" font-size="10" fill="#8b949e">May</text>
 <rect x="356.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="371.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
 <rect x="386.0" y="236.0" width="12.5" height="4.0" rx="2.5" fill="#2a3139"/>
@@ -64,6 +64,6 @@
 <rect x="776.0" y="213.3" width="12.5" height="26.7" rx="2.5" fill="#3fb950"/>
 <rect x="791.0" y="158.9" width="12.5" height="81.1" rx="2.5" fill="#3fb950"/>
 <text x="790" y="260" font-size="10" fill="#8b949e">Dec</text>
-<rect x="806.0" y="225.2" width="12.5" height="14.8" rx="2.5" fill="#3fb950"/>
-<text x="40" y="284" font-size="13" fill="#8b949e">441 contributions in the last 52 weeks</text>
+<rect x="806.0" y="221.6" width="12.5" height="18.4" rx="2.5" fill="#3fb950"/>
+<text x="40" y="284" font-size="13" fill="#8b949e">445 contributions in the last 52 weeks</text>
 </svg>
